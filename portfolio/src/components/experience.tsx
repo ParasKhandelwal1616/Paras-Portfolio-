@@ -13,42 +13,62 @@ const spaceGrotesk = Space_Grotesk({
 
 const EXPERIENCES = [
   {
-    role: "Full Stack Engineering Intern",
-    company: "CRITSO",
-    location: "Mumbai, India (Remote)",
-    date: "July 2025 — Oct 2025",
+    role: "Trainee Engineer",
+    company: "omniXM (Bizlyzer India Pvt. Ltd.)",
+    location: "Pune, India",
+    date: "Aug 2026 — Present",
     description: [
-      "Engineered core modules for 'Accountify,' a scalable Semi-ERP billing platform, directly enhancing enterprise application functionality.",
-      "Architected and implemented production-grade automation scripts for high-frequency data extraction and reporting, improving workflow efficiency by 30%.",
-      "Architected secure REST APIs and optimized database schemas to handle complex enterprise accounting data and automated reporting.",
-      "Delivered end-to-end full-stack features in an agile, remote environment, maintaining strict production-level coding standards."
+      "Designed the system architecture for large-scale report generation, cutting end-to-end time from 40–50 minutes to 8–15 seconds.",
+      "Ran a POC of 17 OLAP engines (BigQuery, Snowflake, ClickHouse, StarRocks +13) across 10 parameters, then completed the full data migration from Cosmos DB and the warehouse to BigQuery and redesigned the calculation layer for faster computation.",
+      "Developed OmniSense, an agentic LLM analytics platform for a leading biotech client’s campus data: a multi-agent pipeline (Planner, Executor, Query, Calculations, Presenter, Validator) with RAG and prompt tuning, deployed on Azure.",
+      "Shipped the omniXM Architecture Atlas, an interactive map of 55 CXM workflows, 900+ UI steps and 240+ APIs.",
     ],
-    tech: ["React.js","Next.js","Typescript", "Postgress", "FastApi", "Rust", "REST APIs", "Automation"],
-    certificate: "https://drive.google.com/file/d/1LjfUPiEcWiYSLKnHXZbZed2gBUFGQ6P6/view?usp=sharing"
+    tech: ["BigQuery", "Snowflake", "Azure", "LLMs", "RAG", "Agentic AI", "TypeScript"],
   },
   {
-    role: "Development Lead",
-    company: "Heritage and Tourism Club | MITS-DU",
-    location: "Gwalior, India",
-    date: "Jan 2025 — Present",
+    role: "Full Stack Developer Intern",
+    company: "Univ Technologies",
+    location: "Delhi, India",
+    date: "Apr 2026 — May 2026",
     description: [
-      "Directed a team of 5+ developers to architect and deploy the official university club platform, driving a 40% increase in event registrations.",
-      "Engineered a concurrent, real-time MERN-stack quiz application capable of handling 200+ simultaneous users without latency drops or database lockups.",
-      "Implemented strict version control and component-driven architecture for seamless team deployments."
+      "Architected a multi-tenant SaaS platform with subdomain routing and cross-domain Firebase Auth, isolating tenants across 50+ institutes in production.",
+      "Engineered an AI question-extraction pipeline (Gemini Pro Vision, OCR) converting PDFs and images into test data, cutting educator effort 90%+.",
+      "Developed a drag-and-drop landing page builder (React, @dnd-kit) with live preview, letting non-technical owners launch branded sites with zero code.",
     ],
-    tech: ["Next.js", "Node.js", "Tailwind CSS", "Vercel", "Git"]
-  }
+    tech: ["React", "Firebase", "Gemini", "OCR", "Next.js", "@dnd-kit"],
+  },
+  {
+    role: "Full Stack Developer Intern",
+    company: "CRITSO",
+    location: "Mumbai, India",
+    date: "Jul 2025 — Oct 2025",
+    description: [
+      "Delivered core modules for Accountify, a cloud billing and ERP platform for the diamond and jewelry industry, in an Agile team.",
+      "Created an AI-powered form generation tool that cut internal template creation time from 2 days to under 2 minutes.",
+      "Implemented a role-based access control (RBAC) system giving admins granular view, edit, delete, and print permissions per user and per form.",
+    ],
+    tech: ["React.js", "Next.js", "TypeScript", "REST APIs", "RBAC"],
+    certificate: "https://drive.google.com/file/d/1LjfUPiEcWiYSLKnHXZbZed2gBUFGQ6P6/view?usp=sharing",
+  },
+  {
+    role: "Frontend Developer | Contract",
+    company: "CRITSO",
+    location: "Mumbai, India",
+    date: "Jun 2025 — Aug 2025",
+    description: [
+      "Launched bapjimaharaj.com solo, from UI/UX concept to production deployment, owning the full product lifecycle end-to-end.",
+    ],
+    tech: ["React", "Next.js", "Tailwind CSS", "UI/UX"],
+  },
 ];
 
 const Experience = () => {
   return (
     <section className={`${spaceGrotesk.variable} font-sans min-h-screen w-full bg-black py-32 px-6 md:px-12 relative overflow-hidden`}>
-      {/* Background Decor */}
       <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-purple-600/5 rounded-full blur-[120px] pointer-events-none" />
       <div className="absolute bottom-0 left-0 w-[500px] h-[500px] bg-indigo-600/5 rounded-full blur-[120px] pointer-events-none" />
 
       <div className="max-w-7xl mx-auto relative z-10">
-        {/* Header Section */}
         <div className="mb-16 md:mb-20">
           <motion.div
             initial={{ opacity: 0, x: -30 }}
@@ -65,24 +85,19 @@ const Experience = () => {
           </motion.div>
         </div>
 
-        {/* Timeline Section */}
         <div className="relative border-l border-white/10 ml-2 md:ml-6 space-y-12 md:space-y-16">
           {EXPERIENCES.map((exp, index) => (
             <motion.div
-              key={index}
+              key={`${exp.company}-${exp.role}-${exp.date}`}
               initial={{ opacity: 0, x: 20 }}
               whileInView={{ opacity: 1, x: 0 }}
               viewport={{ once: true }}
               transition={{ duration: 0.6, delay: index * 0.1 }}
               className="relative pl-6 md:pl-12 group"
             >
-              {/* Timeline Dot with Glow */}
               <div className="absolute -left-[5px] top-2 h-2.5 w-2.5 rounded-full bg-purple-500 ring-4 ring-black transition-all duration-500 group-hover:scale-150 group-hover:shadow-[0_0_20px_#a855f7]" />
 
-              {/* Glassmorphism Card */}
               <div className="relative bg-white/5 backdrop-blur-xl rounded-2xl md:rounded-3xl p-5 md:p-10 border border-white/10 shadow-2xl transition-all duration-500 hover:border-purple-500/30 hover:shadow-purple-500/5 hover:-translate-y-1">
-                
-                {/* Header: Role, Company & Date */}
                 <div className="flex flex-col md:flex-row md:justify-between md:items-start mb-4 md:mb-6 gap-3 md:gap-4">
                   <div>
                     <h3 className="text-xl md:text-3xl font-black text-white tracking-tight group-hover:text-purple-400 transition-colors duration-300">
@@ -96,23 +111,20 @@ const Experience = () => {
                   </div>
                 </div>
 
-                {/* Description Bullets */}
                 <ul className="space-y-3 md:space-y-4 mb-6 md:mb-8">
-                  {exp.description.map((bullet, i) => (
-                    <li key={i} className="text-gray-400 text-xs md:text-base font-medium leading-relaxed flex items-start group/bullet">
+                  {exp.description.map((bullet) => (
+                    <li key={bullet} className="text-gray-400 text-xs md:text-base font-medium leading-relaxed flex items-start group/bullet">
                       <span className="text-purple-500 mr-3 md:mr-4 mt-1 md:mt-1.5 text-[10px] md:text-xs transition-transform duration-300 group-hover/bullet:translate-x-1">▹</span>
                       <span className="transition-colors duration-300 group-hover:text-gray-200">{bullet}</span>
                     </li>
                   ))}
                 </ul>
 
-                {/* Footer: Tech Stack & Actions */}
                 <div className="flex flex-col md:flex-row md:items-end justify-between gap-5 md:gap-6">
-                  {/* Tech Stack Tags */}
                   <div className="flex flex-wrap gap-1.5 md:gap-2 max-w-md">
                     {exp.tech.map((t) => (
-                      <span 
-                        key={t} 
+                      <span
+                        key={t}
                         className="px-2 md:px-3 py-0.5 md:py-1 text-[8px] md:text-xs font-bold tracking-widest uppercase bg-purple-900/20 border border-purple-500/30 text-purple-300 rounded-full backdrop-blur-md transition-all duration-300 group-hover:border-purple-500/60 group-hover:bg-purple-900/40"
                       >
                         {t}
@@ -120,9 +132,8 @@ const Experience = () => {
                     ))}
                   </div>
 
-                  {/* Action Buttons */}
                   {exp.certificate && (
-                    <a 
+                    <a
                       href={exp.certificate}
                       target="_blank"
                       rel="noopener noreferrer"
@@ -134,7 +145,6 @@ const Experience = () => {
                     </a>
                   )}
                 </div>
-
               </div>
             </motion.div>
           ))}

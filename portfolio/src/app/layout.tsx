@@ -18,8 +18,9 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Paras Portfolio",
-  description: "Personal portfolio to showcase my skill and all the projects",
+  title: "Paras Khandelwal | Trainee Engineer at omniXM",
+  description:
+    "Portfolio of Paras Khandelwal — Trainee Engineer at omniXM in Pune. Full-stack, OLAP, agentic AI, Runforge, and NexusIDE.",
   icons: {
     icon: '/online-resume.png',
   },

@@ -7,55 +7,53 @@ import { Github, ExternalLink } from 'lucide-react';
 
 const PROJECTS = [
   {
+    title: "Runforge",
+    description: "AI-powered CI/CD diagnosis GitHub App. Groq analyzes failed workflows and posts root-cause fixes on PRs, cutting debug time from 50–60 min to under 2. Async webhook pipeline (BullMQ, Redis) answers GitHub in <100ms. Live on the GitHub Apps Marketplace — 57+ real CI failures across 7+ repos.",
+    image: null,
+    tech: ["Node.js", "TypeScript", "BullMQ", "Redis", "MongoDB", "Groq AI"],
+    github: "https://github.com/ParasKhandelwal1616/Runforge",
+    link: "https://github.com/ParasKhandelwal1616/Runforge",
+  },
+  {
     title: "NexusIDE",
-    description: "A real-time collaborative cloud code editor engineered with low-latency WebSocket bridges for seamless multi-user typing and synchronized execution environments.",
-    image: "/NexusIDE.png", 
-    tech: ["React", "Node.js", "Socket.io", "Express", "MongoDB"],
-    github: "https://github.com/ParasKhandelwal1616/Colabrative-IDE", 
-    link: "https://nexus-ide-v1.vercel.app" 
+    description: "Collaborative cloud code editor with a Docker sandbox for Python, C++, Java and JS at sub-500ms latency. Real-time editing via Yjs CRDTs and WebSockets, live cursors, and multi-user sync under 50ms. Full-stack CI/CD and a MongoDB architecture that cut project load times by 40%.",
+    image: "/NexusIDE.png",
+    tech: ["Next.js", "TypeScript", "Docker", "Node.js", "Socket.io", "Yjs", "MongoDB"],
+    github: "https://github.com/ParasKhandelwal1616/Colabrative-IDE",
+    link: "https://nexus-ide-v1.vercel.app",
   },
   {
     title: "Sentinel EWS",
-    description: "A production-grade Disaster Early Warning System featuring real-time WebSocket broadcasting, an offline-first IndexedDB vault for zero-signal environments, and multimodal AI for autonomous threat verification.",
-    image: "/sentenalews.png", 
+    description: "Disaster early warning system with real-time WebSocket broadcasting, an offline-first IndexedDB vault for zero-signal environments, and multimodal AI for autonomous threat verification.",
+    image: "/sentenalews.png",
     tech: ["Next.js", "Node.js", "IndexedDB", "WebSockets", "Gemini AI"],
-    github: "https://github.com/ParasKhandelwal1616/sentinel-ews", 
-    link: "https://sentinel-ews.vercel.app" 
+    github: "https://github.com/ParasKhandelwal1616/sentinel-ews",
+    link: "https://sentinel-ews.vercel.app",
   },
   {
     title: "RestForge API Workspace",
-    description: "A real-time collaborative API testing and documentation platform. Engineered to allow multiple developers to concurrently build, test, and debug REST endpoints with synchronized request states.",
-    image: "/api testing.png", 
+    description: "Collaborative API testing and documentation workspace. Multiple developers can concurrently build, test, and debug REST endpoints with synchronized request state.",
+    image: "/api testing.png",
     tech: ["React", "Node.js", "Socket.io", "Express", "Tailwind CSS"],
-    github: "https://github.com/ParasKhandelwal1616/API-Collabe-testing", 
-    link: "https://api-collabe-testing-972m.vercel.app/" 
+    github: "https://github.com/ParasKhandelwal1616/API-Collabe-testing",
+    link: "https://api-collabe-testing-972m.vercel.app/",
   },
   {
     title: "MITS Freshers Portal",
-    description: "An end-to-end event management and registration platform engineered for the incoming freshman class. Designed to handle concurrent user registrations, featuring dynamic ticketing and a live event dashboard.",
-    image: "/Mits fressers.png", 
+    description: "Event management and registration platform for the incoming freshman class — concurrent registrations, dynamic ticketing, and a live event dashboard.",
+    image: "/Mits fressers.png",
     tech: ["React", "Node.js", "Express", "MongoDB", "Tailwind"],
-    github: "https://github.com/ParasKhandelwal1616/MITS-Fresher", 
-    link: "https://mits-fresher.vercel.app" 
+    github: "https://github.com/ParasKhandelwal1616/MITS-Fresher",
+    link: "https://mits-fresher.vercel.app",
   },
   {
-    title: "College Tech Platform",
-    description: "A collaborative team development project built for the university club. Engineered with strict version control, component-driven architecture, and deployed to a production edge network.",
-    image: "/club.png", 
-    tech: ["Next.js", "Tailwind CSS", "GitHub Actions", "Vercel"],
-    github: "https://github.com/ParasKhandelwal1616/Heritage-Tourism-Web-Portal", 
-    link: "https://heritage-tourism-web-portal-tv5t.vercel.app/" 
+    title: "Heritage & Tourism Club",
+    description: "Official club platform and MERN quiz app led as Development Lead — 5 developers, 200+ concurrent users, component-driven architecture and production deploys.",
+    image: "/club.png",
+    tech: ["Next.js", "Node.js", "MongoDB", "Tailwind CSS", "Vercel"],
+    github: "https://github.com/ParasKhandelwal1616/Heritage-Tourism-Web-Portal",
+    link: "https://heritage-tourism-web-portal-tv5t.vercel.app/",
   },
-
-  
-  {
-    title: "Interactive 3D Portfolio",
-    description: "A highly interactive, performance-optimized developer portfolio utilizing advanced frontend rendering, glassmorphism UI, and modern typography to showcase full-stack architecture.",
-    image: "/portfalio.png", 
-    tech: ["Next.js", "Tailwind CSS", "Framer Motion", "Space Grotesk"],
-    github: "https://github.com/ParasKhandelwal1616/Paras-Portfolio-", 
-    link: "https://paras-portfolio-eight.vercel.app" 
-  }
 ];
 
 const ProjectCard = ({ project, index }: { project: typeof PROJECTS[0], index: number }) => {
@@ -108,12 +106,21 @@ const ProjectCard = ({ project, index }: { project: typeof PROJECTS[0], index: n
       >
         {/* Background Image - Zoom corrected */}
         <div className="absolute inset-0 z-0">
-          <Image 
-            src={project.image} 
-            alt={project.title} 
-            fill 
-            className={`object-cover transition-opacity duration-700 ${isTap ? 'opacity-40' : 'opacity-90'} group-hover:opacity-40`}
-          />
+          {project.image ? (
+            <Image
+              src={project.image}
+              alt={project.title}
+              fill
+              className={`object-cover transition-opacity duration-700 ${isTap ? 'opacity-40' : 'opacity-90'} group-hover:opacity-40`}
+            />
+          ) : (
+            <div className={`absolute inset-0 bg-gradient-to-br from-purple-950 via-indigo-950 to-black transition-opacity duration-700 ${isTap ? 'opacity-50' : 'opacity-100'} group-hover:opacity-50`}>
+              <div className="absolute inset-0 bg-[radial-gradient(circle_at_30%_20%,_#8b5cf640,_transparent_50%)]" />
+              <div className="absolute inset-0 flex items-center justify-center">
+                <span className="text-5xl md:text-7xl font-black text-white/10 tracking-tighter uppercase">{project.title}</span>
+              </div>
+            </div>
+          )}
         </div>
 
         {/* Static Bottom Gradient for readability */}

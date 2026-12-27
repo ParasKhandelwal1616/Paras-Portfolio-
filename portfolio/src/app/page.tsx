@@ -7,10 +7,8 @@ import About from "./About/page";
 import Technical from "./Technical/page";
 import ProjectsPage from "./Projects/page";
 import Experience from "@/components/experience";
-
-
-
-
+import Education from "@/components/education";
+import Contact from "@/components/contact";
 
 export default  function Home() {
   // Artificial delay to see the loading.tsx in action
@@ -35,6 +33,8 @@ if(isloading){
       <Experience/>
      <Technical/>
      <ProjectsPage/>
+     <Education />
+     <Contact />
     </>
   );
 }

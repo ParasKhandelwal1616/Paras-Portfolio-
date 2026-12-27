@@ -94,25 +94,23 @@ export default function About() {
 
           <motion.div variants={fadeInUp} className="space-y-6 text-base md:text-xl text-gray-400 font-medium leading-relaxed">
             <p>
-              I am a <span className="text-white">Full-Stack Engineer</span> who specializes in building resilient, real-time systems.
-            </p>
-            
-            <p>
-              I don&apos;t just build web apps; I architect solutions for complex problems—from 
-              <span className="text-[#8b5cf6]"> offline-first data caching</span> in zero-signal environments to 
-              <span className="text-[#8b5cf6]"> low-latency WebSocket bridges</span>.
+              I am a <span className="text-white">Trainee Engineer at omniXM</span> in Pune, working across full-stack products, OLAP platforms, and agentic AI systems.
             </p>
 
             <p>
-              My core stack runs on <span className="text-white">Next.js and Node.js</span>, but my real focus is on scalable system design and writing C++ algorithms that execute with optimal efficiency.
+              Recently I cut large-scale report generation from <span className="text-[#8b5cf6]">40–50 minutes to 8–15 seconds</span>, migrated a warehouse to BigQuery after evaluating 17 OLAP engines, and shipped <span className="text-[#8b5cf6]">OmniSense</span> — a multi-agent LLM analytics pipeline with RAG, deployed on Azure.
             </p>
 
-            <motion.div 
+            <p>
+              I also build developer tools like <span className="text-white">Runforge</span> (AI CI/CD diagnosis on the GitHub Apps Marketplace) and <span className="text-white">NexusIDE</span>. B.Tech CSE at MITS Gwalior; BS Data Science foundation at IIT Madras.
+            </p>
+
+            <motion.div
               variants={fadeInUp}
               className="pt-4 flex justify-center md:justify-start"
             >
               <div className="inline-block px-4 py-2 border border-white/10 rounded-full bg-white/5 text-xs md:text-sm text-white hover:bg-white/10 transition-colors cursor-default">
-                Available for high-performing teams
+                omniXM · Pune · Aug 2026 — Present
               </div>
             </motion.div>
           </motion.div>

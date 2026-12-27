@@ -15,16 +15,14 @@ const SplineScene = dynamic(() => import('../../components/Spline'), {
 });
 
 const titles = [
+  "Trainee Engineer",
   "Full Stack Developer",
+  "Agentic AI Engineer",
+  "OLAP & Data Platforms",
   "Backend Developer",
-  "Frontend Specialist",
-  "MERN Stack Developer",
-  "Creative Developer & Designer",
-  "Software Engineer",
   "Open Source Contributor",
-  "Systems & Tools Developer",
+  "Systems Architect",
   "Cloud & DevOps Engineer",
-  "Real-Time Systems Developer",
 ];
 
 export default function Landing() {
@@ -75,7 +73,7 @@ export default function Landing() {
         &lt; Welcome to my portfolio /&gt;
       </p>
       <a
-        href="https://drive.google.com/file/d/11LhUBdsIoAU_OSChcArDIMsIWgHk-1BL/view?usp=drive_link"
+        href="/paras_resume_Nov_2026.pdf"
         target="_blank"
         rel="noopener noreferrer"
         className="absolute top-14 left-1/2 -translate-x-1/2 z-30"
@@ -137,15 +135,15 @@ export default function Landing() {
             </p>
             <p className="pl-4 text-slate-300">
               <span className="text-blue-300">location</span>:{" "}
-              <span className="text-orange-300">&quot;India 🇮🇳&quot;</span>,
+              <span className="text-orange-300">&quot;Pune, India&quot;</span>,
             </p>
             <p className="pl-4 text-slate-300">
-              <span className="text-blue-300">passion</span>:{" "}
-              <span className="text-orange-300">&quot;Building cool stuff&quot;</span>,
+              <span className="text-blue-300">role</span>:{" "}
+              <span className="text-orange-300">&quot;Trainee Engineer&quot;</span>,
             </p>
             <p className="pl-4 text-slate-300">
-              <span className="text-blue-300">openToWork</span>:{" "}
-              <span className="text-green-400">true</span>
+              <span className="text-blue-300">company</span>:{" "}
+              <span className="text-orange-300">&quot;omniXM&quot;</span>
             </p>
             <p className="text-yellow-400">&#125;</p>
           </motion.div>
@@ -171,7 +169,7 @@ export default function Landing() {
           className="text-right flex flex-col items-end justify-center gap-4 max-w-sm ml-auto"
         >
           <p className="text-sm uppercase tracking-widest text-purple-400 font-mono">
-            Open Source Enthusiast
+            omniXM · Pune
           </p>
           <div className="flex flex-col items-end gap-1">
             <span className="text-xs text-slate-500 font-mono uppercase tracking-widest">
@@ -194,7 +192,7 @@ export default function Landing() {
             transition={{ delay: 1.2 }}
             className="flex flex-wrap justify-end gap-2"
           >
-            {["Next.js", "TypeScript", "Node.js", "MongoDB", "Docker", "Redis"].map((tech, i) => (
+            {["Next.js", "TypeScript", "BigQuery", "Groq", "Azure", "Docker"].map((tech, i) => (
               <motion.span
                 key={tech}
                 initial={{ opacity: 0, scale: 0.8 }}
@@ -304,9 +302,9 @@ export default function Landing() {
           </div>
           <p><span className="text-blue-400">const</span> <span className="text-green-400">developer</span> <span className="text-white">=</span> <span className="text-yellow-400">&#123;</span></p>
           <p className="pl-4 text-slate-300"><span className="text-blue-300">name</span>: <span className="text-orange-300">&quot;Paras Khandelwal&quot;</span>,</p>
-          <p className="pl-4 text-slate-300"><span className="text-blue-300">location</span>: <span className="text-orange-300">&quot;India 🇮🇳&quot;</span>,</p>
-          <p className="pl-4 text-slate-300"><span className="text-blue-300">passion</span>: <span className="text-orange-300">&quot;Building cool stuff&quot;</span>,</p>
-          <p className="pl-4 text-slate-300"><span className="text-blue-300">openToWork</span>: <span className="text-green-400">true</span></p>
+          <p className="pl-4 text-slate-300"><span className="text-blue-300">location</span>: <span className="text-orange-300">&quot;Pune, India&quot;</span>,</p>
+          <p className="pl-4 text-slate-300"><span className="text-blue-300">role</span>: <span className="text-orange-300">&quot;Trainee Engineer&quot;</span>,</p>
+          <p className="pl-4 text-slate-300"><span className="text-blue-300">company</span>: <span className="text-orange-300">&quot;omniXM&quot;</span></p>
           <p className="text-yellow-400">&#125;</p>
         </motion.div>
 
@@ -317,7 +315,7 @@ export default function Landing() {
           transition={{ delay: 0.9 }}
           className="flex flex-wrap justify-center gap-2"
         >
-          {["Next.js", "TypeScript", "Node.js", "MongoDB", "Docker", "Redis"].map((tech) => (
+          {["Next.js", "TypeScript", "BigQuery", "Groq", "Azure", "Docker"].map((tech) => (
             <span key={tech} className="px-3 py-1 rounded-full border border-purple-700/50 bg-purple-900/20 text-purple-300 text-xs font-mono">
               {tech}
             </span>
